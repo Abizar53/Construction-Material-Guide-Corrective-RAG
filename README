@@ -32,7 +32,7 @@ The goal of this project is to explore and implement **RAG pipelines, document r
 
 
 
-C_RAG/
+Basic_Ra/
 │
 ├── Data/
 │   └── Building_Materials_Product_Database (1).pdf
