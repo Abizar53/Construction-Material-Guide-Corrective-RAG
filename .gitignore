@@ -1,5 +1,18 @@
-# Virtual environment
+# Virtual environments
 Virtual_Env/
+venv/
+.venv/
 
 # Environment variables
 .env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
