@@ -17,4 +17,28 @@ def Get_Prompt_template():
                             )
     return Template
 
+def Filter_Template():
+        
+    Filter_prompt = PromptTemplate(
+        input_variables=["Question", "Context"],
+        template="""
+        You are a strict relevance filter.
+
+        Use only the provided question and sentence to determine relevance.
+
+        Question:
+        {Question}
+
+        Context:
+        {Context}
+
+        Return "KEEP": true only if the sentence directly helps answer the question.
+        Return REMOVE otherwise.
+
+        Return only one word:
+         KEEP
+         REMOVE"""
+        )
+    return Filter_prompt
+
 
