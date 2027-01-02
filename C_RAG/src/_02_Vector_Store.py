@@ -16,3 +16,14 @@ client
 
 # Generate Embeddigs + vector data(Typesense)
 # this function could take both argument,runs in two ways (if model is provided / model not provided)
+def EmbeddingVectorStore(
+    documents: list[Document],
+    Model=None
+):
+    if Model is None:
+        Model = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
+
+    Cloud_DB = Typesense.from_documents(documents=documents , embedding=Model , typesense_client=client
+    )
+
+    return Cloud_DB
